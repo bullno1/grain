@@ -7,6 +7,7 @@
 #include <cute.h>
 #include <stdio.h>
 #include <dcimgui.h>
+#include "scenes.h"
 
 #ifdef __EMSCRIPTEN__
 #	include <emscripten/html5.h>
@@ -61,7 +62,7 @@ init(int argc, const char** argv) {
 		cf_fs_mount(user_dir, "/user", true);
 		cf_fs_set_write_directory(user_dir);
 
-		bgame_push_scene("editor");
+		bgame_push_scene(editor);
 
 		app_created = true;
 	}
